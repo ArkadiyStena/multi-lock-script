@@ -1,0 +1,14 @@
+bitarray==3.7.1
+certifi==2025.8.3
+cffi==2.0.0
+charset-normalizer==3.4.3
+idna==3.10
+pycparser==2.23
+pycryptodomex==3.23.0
+PyNaCl==1.6.0
+pytoniq==0.1.41
+pytoniq-core==0.1.44
+requests==2.32.5
+setuptools==80.9.0
+urllib3==2.5.0
+x25519==0.0.2
